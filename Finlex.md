@@ -28,10 +28,6 @@ There are also files that do not pass the parallel scripts and are renamed to *.
 | sv/asd19921607.xml | many xml tags on one line |
 | fi/asd19960460.xml | many xml tags on one line |
 | fi/asd19960477.xml | many xml tags on one line |
-| fi/asd20150455.xml | "& # 1 0 ;" used in Pykala identification field |
-| fi/asd20150502.xml | "& # 1 0 ;" used in Pykala identification field |
-| sv/asd20150455.xml | "& # 1 0 ;" used in Pykala identification field |
-| sv/asd20150502.xml | "& # 1 0 ;" used in Pykala identification field |
 
 There are also some documents that contain strangely ocr'd(?) characters, typos in tags (typos in text would require way too much work, so they are left as such), missing date tags, inconsistent use of different hyphen/dash characters, etc. There are preprocessing scripts for these cases too that are described below.
 
