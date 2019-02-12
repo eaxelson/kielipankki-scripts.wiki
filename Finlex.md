@@ -12,7 +12,7 @@ You can unzip them in the same directory. Original statutes are under folder *as
 
 For each original statute, there exist a Finnish version under *asd/fi* and a Swedish version under *asd/sv*, with the exception of a couple of documents. Swedish documents start from year 1920 and after that there are also some files only in Finnish or Swedish, for example small textual changes made to statutes only in one language. For court judgements, there is a full document in the language that was used in court (most often Finnish) and a short summary in the other official language (most often Swedish).
 
-There are some inconsistencies that are documented below. All these cases are taken care in a [preprocessing script](https://github.com/eaxelson/fin-clarin-misc/tree/master/finlex/finlex-rename-files.sh) that renames some files.
+There are some inconsistencies that are documented below. All these cases are taken care in a [preprocessing script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/finlex-rename-files.sh) that renames some files.
 
 For some reason, there are some documents under `kko/fi` that contain a summary in Finnish as well as the original text in Swedish. As the full original text is also under `kko/sv`, it can be omitted from these files leaving just the Finnish abstract. Now the files are renamed to *.xml.swedish and effectively left out.
 
