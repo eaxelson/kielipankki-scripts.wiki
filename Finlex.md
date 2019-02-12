@@ -40,7 +40,7 @@ There are also some documents that contain strangely ocr'd(?) characters, typos 
 
 First, run the [preprocessing script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/finlex-rename-files.sh) that renames some files as described above.
 
-Then, run iconv for all xml files.
+(Not needed: Then, run iconv for all xml files.)
 
 Check that there are no non-printable characters (note: use `perl -C` and `grep -P '\x{2015}'` with unicode). The following script (replace `cut` with `perl -C -pe 's/[^\:]+\:[^\:]+\:(.*)/\1/;'` if cut doesn't handle multibyte characters right)
 
@@ -68,15 +68,9 @@ reveals that we have following kinds of non-printable characters:
         
 </nowiki>
 
-All the above cases can be handled with `sed "s/\xc2\x82/é/g; s/Ã\xc2\x96/Ö/g; s/Â\xc2\x96/-/g; s/\xc2\x96/-/g; s/\xc2\x92/'/g; s/\xc2\x8fÅ/Å/g; s/\xc2\x8f/Å/g; s/\xc2\x94//g; s/\xc2\x91/'/g; s/\xc2\x8e/Ä/g; s/Â\xc2\x97/-/g; s/\xc2\x85/à/g;"`
+All the above cases can be handled with a [script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/finlex-fix-nonprintable-characters.sh).
 
-Also fix file `asd/sv/1992/asd19920149.xml` with `sed s/Ã¤/ä/g;`.
-
-Check format (UTF-8) of files:
-
-`for dir in "asd/fi" "asd/sv" "kko/fi" "kko/sv" "kho/fi" "kho/sv"; do echo "Checking that files in directory "$dir" are UTF-8, printing files that are not:" && file $dir/*/*.xml | grep -v 'XML 1.0 document, UTF-8 Unicode text' ; done`
-
-For some reason, kho/fi/2017/kho201700152.xml gives some strange results but compiles fine.
+Check format (UTF-8) of files with a [script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/finlex-check-utf8.sh). For some reason, kho/fi/2017/kho201700152.xml gives some strange results but compiles fine.
 
 (Is this needed? Check XML validity, can be slow for all the files: `python -c "import sys, xml.dom.minidom as d; d.parse(sys.argv[1])" FILE`).
 
@@ -114,11 +108,7 @@ and court documents:
 
 fix the dates or) leave them as such. Scripts will just set the date from first to last day of the given year if date cannot be extracted from xml file.
 
-Further [preprocess](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/finlex-preprocess.pl) the files:
-
-`for file in asd/fi/*/*.xml; do echo $file && ./finlex-preprocess.pl < $file > foo && mv foo $file; done`
-
-and the same for other directories. This can be slow if there are many files to process.
+Further [preprocess](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/finlex-fix-spaces-etc.sh) the files. This can be slow if there are many files to process.
 
 
 ## Extracting the text, adding link elements, lemmatization, handling punctuation, adding VRT tags etc.
