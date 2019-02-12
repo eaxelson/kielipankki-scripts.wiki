@@ -42,7 +42,7 @@ First, run the [preprocessing script](https://github.com/eaxelson/kielipankki-sc
 
 Then, run iconv for all xml files.
 
-Check that there are no non-printable characters (note: use `perl -C` and `grep -P '\x{2015}'` with unicode). The following script (replace `cut` with `perl -C -pe 's/[^\:]+\:(.*)/\1/;'` if cut doesn't handle multibyte characters right)
+Check that there are no non-printable characters (note: use `perl -C` and `grep -P '\x{2015}'` with unicode). The following script (replace `cut` with `perl -C -pe 's/[^\:]+\:[^\:]+\:(.*)/\1/;'` if cut doesn't handle multibyte characters right)
 
 <nowiki>
     
