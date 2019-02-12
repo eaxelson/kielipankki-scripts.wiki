@@ -16,7 +16,7 @@ There are some inconsistencies that are documented below. All these cases are ta
 
 For some reason, there are some documents under `kko/fi` that contain a summary in Finnish as well as the original text in Swedish. As the full original text is also under `kko/sv`, it can be omitted from these files leaving just the Finnish abstract. Now the files are renamed to *.xml.swedish and effectively left out.
 
-There is also one empty Finnish file (*asd/fi/1994/asd19940635.xml*) but the Swedish equivalent exists (*asd/sv/1994/asd19940635.xml*).
+There is also one empty Finnish file (*asd/fi/1994/asd19940635.xml*) but the Swedish equivalent exists (*asd/sv/1994/asd19940635.xml*). It is renamed to *asd/fi/1994/asd19940635.xml.empty*, effectively leaving it out.
 
 For asd/fi documents older than 1906, there are two files that are equivalent, e.g. asd17340001000.xml and     asd17340001.xml. They are renamed to *.xml.duplicate. Also: asd/fi/1906/asd19070006001.xml is in wrong directory.
 
