@@ -38,7 +38,7 @@ There are also some documents that contain strangely ocr'd(?) characters, typos 
 
 ## Preprocessing
 
-First, run the [preprocessing script](https://github.com/eaxelson/fin-clarin-misc/tree/master/finlex/finlex-rename-files.sh) that renames some files as described above.
+First, run the [preprocessing script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/finlex-rename-files.sh) that renames some files as described above.
 
 Then, run iconv for all xml files.
 
