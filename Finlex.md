@@ -108,12 +108,12 @@ and court documents:
 
 fix the dates or) leave them as such. Scripts will just set the date from first to last day of the given year if date cannot be extracted from xml file.
 
-Further [preprocess](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/finlex-fix-spaces-etc.sh) the files. This can be slow if there are many files to process.
+Further [preprocess](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/finlex-fix-spaces-etc.sh) the files. This can be slow if there are many files to process.
 
 
 ## Extracting the text, adding link elements, lemmatization, handling punctuation, adding VRT tags etc.
 
-For statutes (asd), use [these scripts](https://github.com/eaxelson/fin-clarin-misc/tree/master/finlex/parallel-statutes). For court decisions (kko and kho), use [these scripts](https://github.com/eaxelson/fin-clarin-misc/tree/master/finlex/court-decisions).
+For statutes (asd), use [these scripts](https://github.com/eaxelson/kielipankki-scripts/tree/master/finlex/parallel-statutes). For court decisions (kko and kho), use [these scripts](https://github.com/eaxelson/kielipankki-scripts/tree/master/finlex/court-decisions).
 
 TODO: There are some problems with generating the urls. The Swedish ones seem not to work at all, and there are e.g. years 1906, 1917 and 1918 that do not work form Finnish ones.
 
@@ -137,7 +137,7 @@ For statutes corpora: asd_fi will contain all *.xml files in asd/fi/; asd_sv wil
     
 </nowiki>
 
-Seems that there are [153 statutes](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/parallel-statutes/only-sv-statutes.txt) only in Swedish and [584 statutes](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/parallel-statutes/only-fi-statutes.txt) only in Finnish. These are included in asd_fi and asd_sv but must be left out from asd_par_fi and asd_par_sv.
+Seems that there are [153 statutes](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/parallel-statutes/only-sv-statutes.txt) only in Swedish and [584 statutes](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/parallel-statutes/only-fi-statutes.txt) only in Finnish. These are included in asd_fi and asd_sv but must be left out from asd_par_fi and asd_par_sv.
 
 <nowiki>
     
@@ -148,11 +148,11 @@ Seems that there are [153 statutes](https://github.com/eaxelson/fin-clarin-misc/
     
 </nowiki>
 
-Parallel corpora (asd_par_fi, asd_par_sv) are compiled with [this script](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/parallel-statutes/generate-asd-par-on-taito.sh). Ordinary corpora (asd_fi, asd_sv) are compiled with [this script](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/parallel-statutes/generate-asd-on-taito.sh). TODO: support analyzed format.
+Parallel corpora (asd_par_fi, asd_par_sv) are compiled with [this script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/parallel-statutes/generate-asd-par-on-taito.sh). Ordinary corpora (asd_fi, asd_sv) are compiled with [this script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/parallel-statutes/generate-asd-on-taito.sh). TODO: support analyzed format.
 
 ### Court decisions (kko_fi, kho_fi, kko_sv, kho_sv)
 
-The corpora are compiled with [this script](https://github.com/eaxelson/fin-clarin-misc/blob/master/finlex/court-decisions/generate-kko-and-kho-on-taito.sh). TODO: support analyzed format.
+The corpora are compiled with [this script](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/court-decisions/generate-kko-and-kho-on-taito.sh). TODO: support analyzed format.
 
 
 
