@@ -20,7 +20,7 @@ There is also one empty Finnish file (*asd/fi/1994/asd19940635.xml*) but the Swe
 
 For asd/fi documents older than 1906, there are two files that are equivalent, e.g. asd17340001000.xml and     asd17340001.xml. They are renamed to *.xml.duplicate. Also: asd/fi/1906/asd19070006001.xml is in wrong directory.
 
-There are also files that do not pass the parallel scripts and are renamed to *.xml.error:
+There are also files that do not pass the parallel scripts and are renamed to *.xml.error (TODO: fix the scripts):
 
 | *file* | *explanation* |
 | ------ | ------------- |
