@@ -106,6 +106,7 @@ fix the dates or) leave them as such. Scripts will just set the date from first 
 
 Further [preprocess](https://github.com/eaxelson/kielipankki-scripts/blob/master/finlex/finlex-fix-spaces-etc.sh) the files. This can be slow if there are many files to process.
 
+Check that the files are valid vrt with _vrt-validate_ (available at https://github.com/CSCfi/Kielipankki-konversio/blob/master/vrt-tools/vrt-validate if you have the rights).
 
 ## Extracting the text, adding link elements, lemmatization, handling punctuation, adding VRT tags etc.
 
