@@ -118,6 +118,19 @@ TODO: There are some problems with generating the urls. The Swedish ones seem no
 
 Zip the vrt files, copy them to taito-shell under /proj/clarin/vrt-in and ask them to be analyzed.
 
+OR
+
+Fetch the scripts from CSC's [github repo](https://github.com/CSCfi/Kielipankki-konversio), copy the relevant dependecies from CSC's taito-shell, and analyze the vrt files.
+
+<nowiki>
+    
+    bin/vrt-pack INDIR --out data
+    for file in data/*/*.vrf; do bin/vrt-name --in-place --position 1=word $file; done
+    for file in data/*/*.vrf; do echo $file && bin/TDPipe $file > log ; done
+    bin/vrt-unpack data --out OUTDIR --vrf vrf.Dparse
+
+</nowiki>
+
 ## Generating the corpora
 
 The corpus configurations are currently located in a [separate branch](https://github.com/CSCfi/korp-frontend/tree/finlex-parallel) on [Kielipankki's korp-fronted github repo](https://github.com/CSCfi/korp-frontend), visible at the moment at a [korp test instance](https://korp.csc.fi/test-finlex-par/). We'll probably update the corpora twice a year: in the beginning of year so that all documents from the preceding year will be included, and in summer or early autumn so that all documents from January to June of the current year will be included.
