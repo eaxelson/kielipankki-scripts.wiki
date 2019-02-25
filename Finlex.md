@@ -133,13 +133,22 @@ Fetch the scripts from CSC's [github repo](https://github.com/CSCfi/Kielipankki-
 
 </nowiki>
 
+Remove `marmot.{in,pos,feat}` with `vrt-drop --dots`. Or use
+`vrt-keep` (give the attributes that will be preserved in the correct order).
+
+CoNLL-2009 names to Korp: `vrt-rename -m feat=msd -m id=ref -m head=dephead -m rel=deprel`
+
+Attributes `lemmacomp` and `lex` are added later in korp scripts.
+
 ### Swedish
 
 <nowiki>
-    
+
+    ...
     bin/vrt-sparv-huntag
     bin/vrt-sparv-swemalt
     # todo: add lemmas and separate pos from msd tag
+    ...
     
 </nowiki>
 
