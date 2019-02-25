@@ -122,6 +122,8 @@ OR
 
 Fetch the scripts from CSC's [github repo](https://github.com/CSCfi/Kielipankki-konversio), copy the relevant dependecies from CSC's taito-shell, and analyze the vrt files.
 
+### Finnish
+
 <nowiki>
     
     bin/vrt-pack INDIR --out data
@@ -129,6 +131,16 @@ Fetch the scripts from CSC's [github repo](https://github.com/CSCfi/Kielipankki-
     for file in data/*/*.vrf; do echo $file && bin/TDPipe $file > log ; done
     bin/vrt-unpack data --out OUTDIR --vrf vrf.Dparse
 
+</nowiki>
+
+### Swedish
+
+<nowiki>
+    
+    bin/vrt-sparv-huntag
+    bin/vrt-sparv-swemalt
+    # todo: add lemmas and separate pos from msd tag
+    
 </nowiki>
 
 ## Generating the corpora
