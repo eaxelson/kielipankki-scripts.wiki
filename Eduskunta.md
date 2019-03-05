@@ -5,7 +5,7 @@ A test instance is located on [Github](https://github.com/CSCfi/korp-frontend/tr
 <nowiki>
     
     PATH=$PATH:/proj/clarin/korp/cwb/bin:/proj/clarin/korp/scripts
-    korp-make --force --corpus-root="/proj/clarin/korp/corpora" --log-file=log --verbose eduskunta_test SOURCEFILE.vrt
+    korp-make --force --corpus-root="/proj/clarin/korp/corpora" --input-attributes="ref lemma lemmacomp pos msd dephead deprel nertag lex/" --log-file=log --verbose eduskunta_test SOURCEFILE.vrt
     
 </nowiki>
 
