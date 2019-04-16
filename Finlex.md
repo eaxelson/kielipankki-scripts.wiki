@@ -144,7 +144,7 @@ Attributes `lemmacomp` and `lex` are added later in korp scripts.
 
 <nowiki>
 
-    ...
+    for file in data/*/*.vrf; do echo $file && ./vrt-sparv-huntag $file | ./vrt-sparv-swemalt | ./vrt-sparv-cstlemma -o `echo $file | perl -pe 's/\.vrf/\.parsed\.vrf/;'` > log; done
     bin/vrt-sparv-huntag
     bin/vrt-sparv-swemalt
     # todo: add lemmas and separate pos from msd tag
