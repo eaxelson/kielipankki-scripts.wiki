@@ -133,8 +133,8 @@ Fetch the scripts from CSC's [github repo](https://github.com/CSCfi/Kielipankki-
 
 </nowiki>
 
-Remove `marmot.{in,pos,feat}` with `vrt-drop --dots`. Or use
-`vrt-keep` (give the attributes that will be preserved in the correct order).
+Remove `marmot.{in,pos,feat}` with
+`vrt-keep --names word,lemma,pos,feat,head,rel,id` (give the attributes that will be preserved in the wished order).
 
 CoNLL-2009 names to Korp: `vrt-rename -m feat=msd -m id=ref -m head=dephead -m rel=deprel`
 
